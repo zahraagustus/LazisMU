@@ -86,3 +86,8 @@ npm run start
 <a href="https://github.com/Rymnant/lazismu-dashboard/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Rymnant/lazismu-dashboard" />
 </a>
+
+## UI/UX Design & Prototype (Figma)
+
+Perancangan antarmuka (*User Interface*) untuk *dashboard* pengelolaan zakat dan kategorisasi Muzakki di Lazismu Kotagede dapat dilihat pada tautan berikut:
+* 🎨 **[Lihat Desain & Prototipe di Figma](https://www.figma.com/design/ysmEqOiMLZA85cuarLKdIh/LAZISMU-%5E_%5E?node-id=123-942&t=1yLoopAj3OjuP9xM-1/)**
